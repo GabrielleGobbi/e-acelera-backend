@@ -1,0 +1,7 @@
+{
+  "data": [
+    { "id": "ex-1", "title": "Vídeo 1", "topicId": "topic-1", "type": "video" },
+    { "id": "ex-2", "title": "Exercício 1", "topicId": "topic-1", "type": "exercise" }
+  ]
+}
+

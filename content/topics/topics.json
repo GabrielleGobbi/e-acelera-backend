@@ -1,0 +1,7 @@
+{
+  "data": [
+    { "id": "topic-1", "title": "Tópico 1", "themeId": "theme-1" },
+    { "id": "topic-2", "title": "Tópico 2", "themeId": "theme-2" }
+  ]
+}
+
